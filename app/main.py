@@ -141,7 +141,7 @@ def get_index(request: Request):
 
     # 3️⃣ Enviamos a la plantilla
     return templates.TemplateResponse(
-        "pages/index.html",
+        "pages/mantenimiento.html",
         {
             "request": request,
             "clientes": clientes
